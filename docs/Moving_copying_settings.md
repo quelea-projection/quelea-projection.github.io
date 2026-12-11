@@ -1,5 +1,7 @@
 # Moving or copying your settings
-If you are installing Quelea on a second machine, or are swapping to a new one, it is possible to copy (or move) your existing settings and databases.  This will save set up time.  All Quelea's settings are stored in the `.quelea` folder in your user's home area or login profile.  On Linux / Mac the `.quelea` folder will be hidden in your home area.  For Windows it's located under `C:\Users\<username>`, for example `C:\Users\fred\.quelea`.
+If you are installing Quelea on a second machine, or are swapping to a new one, it is possible to copy (or move) your existing settings and databases. For a standard installation, Quelea stores its user data in the `.quelea` folder in your home area or login profile. On Linux and macOS the folder is hidden. On Windows it is normally under `C:\Users\<username>`, for example `C:\Users\fred\.quelea`.
+
+The Snap package uses its own persistent application data directory, normally `~/snap/quelea/common/.quelea`. Check **Help → About** for the [debug log location](Debug_log) if you are unsure where the active data folder is. Copy data to the corresponding folder used by the destination installation; package types may use different locations.
 
 Ensure Quelea is closed on both the source and destination computer, then simply copy your `.quelea` folder to removable storage (e.g. a USB stick) or to network / cloud storage.  Paste a copy of `.quelea` in the relevant place on the destination machine.  When you start Quelea on the new computer it will have the same settings as on the old one.
 

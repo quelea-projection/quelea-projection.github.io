@@ -1,9 +1,10 @@
 # Remote Control API
 
-This document outlines the options in the Quelea Remote Server
-that can be utilised in. A few more have been added since this document was
-created and will be added here eventually. The full list in the source code can
-be found [here](https://github.com/quelea-projection/Quelea/blob/8cb07de3e2df3b29927b01f86babd8c968444cdd/Quelea/src/main/java/org/quelea/server/RemoteControlServer.java#L100-L134).
+This page describes selected endpoints of Quelea's Mobile Remote server. The
+2027.0 source registers additional endpoints; consult
+[`RemoteControlServer`](https://github.com/quelea-projection/Quelea/blob/master/Quelea/src/main/java/org/quelea/server/RemoteControlServer.java)
+and [`RCHandler`](https://github.com/quelea-projection/Quelea/blob/master/Quelea/src/main/java/org/quelea/server/RCHandler.java)
+for the complete implementation and current response formats.
 
 **Continuous refresh requests** should be constantly refreshed 
 for the latest version and their results updated in display. 
@@ -31,7 +32,7 @@ from Quelea to later be used for one-way requests.
     1. [Previous slide](#prev)
     1. [Next item](#nextitem)
     1. [Previous item](#previtem)
-    1. [Play video](#play)
+    1. [Toggle timer playback](#play)
     1. [Record](#record)
     1. [Add a song](#add)
     1. [Add a Bible passage](#addbible)
@@ -70,19 +71,22 @@ List of all lyrics of the item, CSS formatted as such:
 ```
 and HTML formatted as such:
 ```
-<div>
-  <div><p class="empty" onclick="section(0)">Verse 1</p></div>
-  <div><p class="empty" onclick="section(1)"Verse 2</p></div>
-  <div><p class="empty" onclick="section(2)"Verse 3</p></div>
+<div id="outer">
+  <div class="inner"><p class="empty" onclick="section(0);">Verse 1</p></div>
+  <div class="inner current"><p class="empty" onclick="section(1);">Verse 2</p></div>
+  <div class="inner"><p class="empty" onclick="section(2);">Verse 3</p></div>
 </div>
 ```
 Where section() is a one-way request link to /section (see below)
 
-##### Video HTML
+##### Multimedia HTML
 
 `<button type="button" onclick="play();" id="playbutton">Play</button>`
 
 where play() uses /play (see above)
+
+Presentations, PDFs and image groups can return slide thumbnails and
+section links. The exact HTML depends on the current item.
 
 ##### Other
 
@@ -99,8 +103,8 @@ logo,black,clear,video,record
 ```
 
 where logo, black, clear and record equal true if they are currently selected,
-false if not and video is a string used in the button for `/lyrics` (in
-English, it returns "Play" or "Pause")
+false if not. The fourth field is a localized play/pause label; in the current
+implementation it reflects timer status and otherwise returns the play label.
 
 ### /schedule
 
@@ -181,9 +185,10 @@ One-way request to Quelea to move to the next item in the schedule
 
 ### /play
 
-**Play Video**
+**Toggle timer playback**
 
-One-way request to Quelea to toggle play/pause on a video
+The current handler toggles pause on a live timer. It does not currently
+toggle video playback.
 
 ### /record
 
@@ -265,8 +270,8 @@ The link directs to the song add page below.
 
 **Bible Translations list**
 
-Returns a list of all available Bible translations in plain text, separated
-by a line break.
+Returns installed Bible names separated by line breaks. The default Bible is
+prefixed with `*`; slashes in names are represented as ` - `.
 
 ### /books
 
@@ -313,8 +318,8 @@ Not likely to be used in Apps
 **Bible Passage List**
 
 A page containing two selectors (for Bible translation and Bible book), 
-a textbox and button. Button sends the text in the textbox, along with 
-the selections from Bible translation and Bible book to `/add/`
+a textbox and button. The button sends the selected translation, book and
+passage to `/addbible/`.
 
 Not likely to be used in Apps
 

@@ -32,7 +32,7 @@ song. For detailed information on how to do that see section 2.
 instructions under the dedicated tabs (Detailed information,
 Translations, Theme).
 
-Occasionally you may notice that Quelea gets the type of line wrong - it may think a section header is lyrics for example, lyrics are actually chords, etc. If this happens, you can overrite the type by appending the following to the line:
+Occasionally you may notice that Quelea gets the type of line wrong - it may think a section header is lyrics for example, lyrics are actually chords, etc. If this happens, you can override the type by appending the following to the line:
 
  - `//chords` to force the line to be a chord line
  - `//lyrics` to force the line to be a lyrics line
@@ -63,8 +63,6 @@ will not import the songs you already have got, select “Check
 duplicates”. Otherwise, or after that, click on the text “Click to
 select file” and browse to the location of the database file.
 
-![](Add_songs_database_import_path.png)
-
 After you have selected the file, the file path will appear. When you
 select “Import”, Quelea will start to read the file to see what songs
 are stored within the file.
@@ -84,9 +82,10 @@ schedule](Adding_items_to_Order_of_Service#adding-a-song "Adding items to Order 
 
 ## Importing from Elvanto
 
-If you're importing from Elvanto, you'll currently need to manually add your Elvanto client ID to your quelea.properties file. Eventually we'll add this to the options dialog, but this isn't something that we've done as of yet.
-
-Instructions for adding the ID manually can be found [here](https://github.com/quelea-projection/Quelea/issues/86).
+Choose **Database → Import → Elevanto** to start the Elvanto import. Quelea
+includes a default client ID; if you need to use a different one, set it in
+**Tools → Options → Import/Export**, under **Elevanto**. The import opens
+the Elvanto sign-in flow in your browser.
 
 -----
 

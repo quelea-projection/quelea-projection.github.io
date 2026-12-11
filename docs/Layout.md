@@ -4,12 +4,17 @@ One might say Quelea is divided into three sections: [Schedule and
 Database](#schedule-and-database "Schedule and Database"),
 [Preview](#preview "Preview") and [Live](#live "Live").
 
+![The Quelea 2027.0 main window, with an empty order of service and song library](Layout_2027.png)
+
+The Order of Service and library are on the left, Preview is in the middle,
+and Live is on the right. A new installation starts with an empty song library.
+
 ## Schedule and Database
 
 Below you see the Order of Service and the Database, where all your
 songs will be stored and can be organised for different occasion. The
-first time you start Quelea you will need to [add
-songs](Adding_items_to_Order_of_Service#adding-a-song "Adding items to Order of Service") to the
+first time you start Quelea you will need to [create or import
+songs](Adding_songs_to_your_database "Adding songs to your database") in the
 database. Once you have added songs to the database you can start
 [organizing
 them](Adding_items_to_Order_of_Service#organizing-a-schedule "Adding items to Order of Service")
@@ -68,6 +73,9 @@ thing visible on the output (see [Themes](Themes "Themes")). Any
 changes of slide or item will not appear until you deselect the button.
 
 ![](Layout_clear.png)
+
+In this example the background is black, so the clear and black outputs look
+the same; the highlighted button shows which control is active.
 
 -----
 

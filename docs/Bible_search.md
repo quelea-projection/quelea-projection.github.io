@@ -16,9 +16,8 @@ results found.
 ![](Bible_search_results_found.png)
 
 By clicking a translation, the book that contains the results will
-appear. In this example, we start by clicking the America Standard
-Version translation and then it shows the books that contain search
-results (which is only one here). Clicking a book name shows all
+appear. In this example, the American Standard Version is expanded to show
+the books that contain matches for “grace”. Clicking a book name shows all
 chapters containing a search result and clicking a chapter shows all
 verses containing a search result. If only one translation is selected,
 instead of “All”, the first step will automatically skipped and the name

@@ -4,20 +4,19 @@
 
 ### General Interface Options
 
+![Interface options in Quelea 2027.0](General_interface_options_2027.png)
+
 #### Interface language
 
-Allows you to select the interface language of Quelea. At this moment,
-Quelea is available in 19 languages: English, Bulgarian, Chinese, Czech, 
-Dutch, Finish, French, German, Hungarian, Lithuanian, Norwegian, Polish, 
-Portuguese, Punjabi, Russian, Slovenian, Spanish, Swahili, Swedish. 
-More translations are greatly appreciated, so if you know another language 
+Allows you to select the interface language of Quelea. Available languages
+appear in the options. More translations are greatly appreciated, so if you know another language
 that you would like to translate to, read more here [FAQ (Frequently Asked
-Questions)](FAQ_\(Frequently_Asked_Questions\) "FAQ (Frequently Asked Questions)")
+Questions)](FAQ_%28Frequently_Asked_Questions%29 "FAQ (Frequently Asked Questions)")
 
 #### Application theme
 
-Allows you to set a darker color theme for the application or use the 
-default color theme. 
+Choose an application colour theme, including light, dark and high-contrast
+options, or follow the system setting.
 
 #### Database song preview
 
@@ -47,6 +46,11 @@ that allows you to completely hide the projecion output, e.g. if you
 If you feel that the thumbnail size of the preview slides for
 presentations, PDF files or images is too small, you can change it here.
 
+#### Link preview and live panel dividers
+
+Keeps the divider positions in the Preview and Live panels linked, so
+resizing one also adjusts the other.
+
 ### Small Song Text Options
 
 #### Show small song information
@@ -72,7 +76,7 @@ that it can take up if you feel that the text is too small.
 
 Does what it says: checks if there is any later release of Quelea if you
 are connected to the Internet. However, this does not apply to so called
-nightly builds (see question in [FAQ (Frequently Asked Questions)](FAQ_\(Frequently_Asked_Questions\) "FAQ (Frequently Asked Questions)")).
+nightly builds (see question in [FAQ (Frequently Asked Questions)](FAQ_%28Frequently_Asked_Questions%29 "FAQ (Frequently Asked Questions)")).
 
 #### Warn if only one monitor is connected
 
@@ -94,7 +98,8 @@ the song. Of course, if someone that understands both languages could
 translate instead, that is always preferable.
 
 #### CCLI number
-For organisations that have an agreement with the CCLI it is technically required to display the organisation’s CCLI number on all copies of the lyrics.  You can set this by entering your CCLI number in the box.
+Enter your organisation's CCLI licence number to display it with song
+information. Check your licence terms for the requirements that apply to you.
 
 ### Theme Options
 
@@ -164,6 +169,8 @@ a smoother transition. The transition speed can be adjusted as an
 
 ## Text Options
 
+![Text options in Quelea 2027.0](General_text_options_2027.png)
+
 ### Capitalise on each line
 
 Depending on grammatical rules or aesthetic preference you might or
@@ -198,6 +205,13 @@ slimmer line of lyrics, higher means wider line of lyrics (until entire
 screen is filled). Depending on where the line breaks are made in the
 lyrics, the proper number can change the lyrics to a smaller or bigger
 font size.
+
+### Translation text options
+
+Enable **Use Default Translation** and enter a translation name to select that
+translation automatically when songs are added to the schedule. The name
+needs to match a translation stored with the song. You can still choose a
+different translation for a scheduled song; see [Translations](Translations).
 
 -----
 

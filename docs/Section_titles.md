@@ -16,14 +16,16 @@ titles at the moment are:
   - Outro
   - Coda
 
-![](Section_title_example.png)
+![Section titles in the song editor](Add_songs_database_dialog.png)
 
-The tags will then be visible in the preview and live panel (note the tags show up in different colours, for example red for "chorus", blue for a verse) and you can
-quickly jump to a section by using the first letter of each title or the
-corresponding number of the verse that you want to display, i.e. ‘C’ for
-chorus and ‘2’ for the second verse.
+The titles are visible in the preview and live panels. With the live panel
+focused, use `c` for chorus, `p` for pre-chorus, `b` for bridge or `t` for
+tag. A number can select the corresponding numbered verse, for example `2`
+for verse 2. If no matching numbered verse is found, the number selects a
+slide by position instead. Other section titles do not have corresponding
+letter shortcuts in the current key handler.
 
-![](Section_title_live.png)
+![Section titles in the live panel](Layout_live.png)
 
 You can also use these section titles to create a [song sequence](Song_sequences "Song Sequences")
 to avoid having to re-type a section several times.

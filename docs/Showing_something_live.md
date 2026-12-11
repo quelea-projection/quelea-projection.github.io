@@ -8,6 +8,8 @@ your keyboard’s up and down arrow keys. You can also use the Page Up and
 the Page Down keys, which often are used by presentation remotes. Note,
 however, that this will not work if the database panel is selected.
 
+![A song shown in the live panel in Quelea 2027.0](Layout_live.png)
+
 -----
 
 

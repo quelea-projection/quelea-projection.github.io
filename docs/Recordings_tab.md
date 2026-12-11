@@ -1,19 +1,20 @@
 # Recordings tab
 
+![Recording options in Quelea 2027.0](Recordings_tab_2027.png)
+
 ## Path for recordings
 
 Set the path where you want audio recordings to be stored.
 
 ## Automatically convert recordings to MP3 files (requires VLC)
 
-Will automatically start converting a recording to a MP3 file once it is
-done and delete the original recording file. If you are not in need of
-any manual modification of the recording once it is done, the MP3 file
-will be much smaller in size and better for distribution. If, however,
-you want to edit the file in a separate software, for instance to adjust
-sound levels or delete silence, the default WAV format is better. Note
-that WAV files will be significantly larger. If VLC is not found, this
-option will be disabled.
+This option is disabled if VLC is not found. In the current 2027.0 source,
+the Windows and Linux conversion path does not actually start an encoder.
+On macOS, the conversion path can delete the WAV as soon as an MP3 file
+appears, without checking that conversion completed successfully. Leave this
+option off and retain the WAV; if you need an MP3, convert a copy separately
+and check it before removing the original. WAV files can be considerably
+larger than MP3 files.
 
 -----
 

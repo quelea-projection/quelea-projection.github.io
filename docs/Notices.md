@@ -1,34 +1,37 @@
 # Notices
 
-Notices is a feature to quickly display messages above other items. You
-find where to add new ones by clicking the triangular alert button.
+Notices let you display messages over other items. Open the notices window
+using the megaphone button in the toolbar.
 
 ![](Notices_button.png)
 
-The notices window is rather basic: New Notice, to add a new one; Edit
-Notice, to edit one that already is being displayed; and Remove Notice,
-to remove a notice that is being displayed. Below the buttons you find a
-list where stored notices will appear.
+The notices window has **New Notice**, **Edit Notice** and **Remove Notice**
+buttons. The left-hand list contains saved notices; the right-hand list
+contains the notices currently being displayed. Select a current notice to
+edit or remove it.
 
 ![](Notices_dialog.png)
 
 When you want to add a notice, this is what you will see. First you need
 to write the notice (the message that you want to display). Secondly you
 need to decide whether you should display it a certain amount of times
-or if it should stay active until you delete it (`Infinite?`). Lastly
+or if it should stay active until you remove it (`Infinite?`). Lastly
 you can set up the font and colour of the notice. (For further notice
 settings, see [Notices
-tab](Setting_up_Quelea_for_your_needs#notices "Setting up Quelea for your needs"))
+tab](Notices_tab "Setting up Quelea for your needs"))
 
 ![](Notices_new.png)
 
-Once you click “Add notice” a red bar will appear at the bottom of your
-projection (regardless of item showing) with the notice scrolling from
-right to left (in this example, the Mobile Lyrics URL). You can also click
-"Save and add" to start displaying the notice but also store it for later
-usage.
+Click **Add notice** to display it over the current item. The notice scrolls
+across the projection; its background colour and whether it appears at the
+top or bottom can be changed in the Notices options. Click **Save and add**
+to display it and also store it for later use.
 
-![](Notices_example.jpg)
+To prepare a notice without showing it yet, choose **Save**. It will appear
+under Saved notices for you to use later. The live preview in the main window
+also shows notices when they are displayed.
+
+![A notice scrolling over a song in the live display](Notices_example_2027.png)
 
 To re-use a notice you have previously stored, just click the notice in
 the list "Saved notices" and the add dialog will appear preloaded with

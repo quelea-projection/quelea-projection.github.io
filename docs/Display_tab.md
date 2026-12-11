@@ -1,10 +1,11 @@
 # Display tab
 
-We have already covered most of the settings here in previous chapters
-([Selecting output](Setting_up_a_projector#selecting-output "Setting up a projector")
-and [Setting up Stage
-View](Stage_View#setting-up-stage-view "Stage View")), so this part will
-only cover the remaining: Custom Position. 
+Use **Tools → Options → Display** to choose the control, projector and stage
+screens. See [Selecting output](Setting_up_a_projector#selecting-output) and
+[Setting up Stage View](Stage_View#setting-up-stage-view) for those settings.
+This page also explains Custom Position. Display options include the
+[picture-in-picture](Picture_in_picture) projection setting and the
+[logo](Logo) image and placement controls.
 
 ## Custom Position
 
@@ -31,12 +32,11 @@ ratio](http://en.wikipedia.org/wiki/Aspect_ratio_%28image%29) of the
 screen that you later will use, but this will not be discussed in detail
 here. For this example, the wide-screen format 16:9 will be used.
 
-![](Custom_position.png)
+![Display options, including Custom Position controls](Display_tab.png)
 
-As you can see, the screen will be located 50 pixels from the left side
-of the screen and 25 pixels down from the top of the screen, and be 640
-pixels wide and 360 pixels in height. This is of course just an example,
-so feel free to put in any values if you want to use it.
+For example, X = 50, Y = 25, W = 640 and H = 360 places a 640 by 360
+window 50 pixels from the left and 25 pixels from the top. Turn on
+**Custom Position** for the relevant screen to edit these fields.
 
 -----
 

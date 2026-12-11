@@ -14,22 +14,20 @@ their own colours.
 
 ## Set a global theme
 
-A global theme applies to all text-based items in your schedule, apart
-from timers and presentations. Start by clicking the colourful button in
+A global theme can be selected separately for songs and Bible passages in your
+schedule. Start by clicking the colourful button in
 the upper right corner of the Order of Service section. You will see the
 following dialog pop up.
 
 ![](Edit_theme_start.png)
 
-You will find two example themes along with the default theme. You can
-edit (pencil button) or delete (red x button) the two example themes if
-you wish, but the default theme is non-editable for you to always have a
-good standard option to revert to. 
+Available themes appear alongside the default theme. You can edit a saved
+theme with the pencil button or delete it with the trash button. The default
+theme cannot be edited or deleted.
 
-To select a theme, you simply click
-one of them and all items (songs or Bible passages) in your schedule
-will use that layout. You could also select one theme for songs and
-another for Bible passages using the options below the preview image.
+Choose **Song default** or **Bible default** below a theme preview to apply
+it to the corresponding items in the schedule. You can choose different
+themes for songs and Bible passages.
 
 If you would like to add your own theme, click the
 New Theme button in the left corner. Since [setting up a
@@ -44,17 +42,16 @@ appearing to the right of the item when hovering it. You can also reach
 it when editing the item by right-clicking it, selecting “Edit Song” and
 then selecting the tab “Theme”. The second method can be done with an
 item in the schedule (both with songs or Bible passages) or with a song
-in the song database. One thing to notice here is that the individual
-theme will override the default theme, but any other global theme (added
-by you or there by default) will override the individual settings you
-have made. This is an optional feature that can be changed 
-[in the options panel](General_tab#allow-custom-item-theme-to-overwrite-global-theme "General tab").
+in the song database. When a global theme is selected, it normally takes
+precedence over the item's custom theme. To give custom item themes priority,
+enable [Allow custom item themes to override global theme](General_tab#allow-custom-item-theme-to-overwrite-global-theme "General tab")
+in General options. If no global theme is selected for that item type, its
+own theme is used.
 
 ## Setting up a theme
 
-The only difference between setting up a global theme and an individual
-theme is the first line “Theme Name” which is needed to be able to save
-a global theme, other than that, the instructions are the same. As you
+The global theme editor includes a **Theme Name** field; if left blank,
+Quelea uses an untitled name. Otherwise, the controls are similar. As you
 will see, you can change Font appearance, Background and Text position.
 If you already have a theme you want to use, you can copy settings from
 another theme using the dropdown menu next to "Select theme:".
@@ -62,15 +59,11 @@ another theme using the dropdown menu next to "Select theme:".
 
 ### Font appearance
 
-By default, there will only be six fonts available to you and “Noto
-Sans” will be the suggested font to use.
+Choose a font for the main text from the dropdown. To add more fonts to the
+list, click the **+** button next to it.
 
-![](Edit_theme_font.png)
-
-If you would like to add more fonts to choose between, you click the
-ellipsis (...) next to the drop-down menu.
-
-![](Edit_theme_add_fonts.png)
+The plus buttons appear beside the main and translation font selectors in
+the theme editor shown above.
 
 That will open up a new window where you can drag and drop any font that
 you want to add from the left to the right, and any font you would like
@@ -82,24 +75,16 @@ Once you have selected the preferred font, you can select the font
 appearance: if you want the text to be bold, italic, alignment to the
 left, centre or right, and the font colour.
 
-![](Edit_theme_font_appearance.png)
-
 ### More font options – Translation appearance and Shadow settings
 
-By pressing the ellipsis button (...) next to “Font” you find settings
-for the [translated lyrics](Translations "Translations"). You set it up in a
-similar way to the [previous font
-settings](#font-appearance "").
-
-![](Edit_theme_more_options.png)
+Choose a separate font, colour and style for [translated lyrics](Translations).
+These controls are shown under **Translation font** in the theme editor.
 
 You can also set up whether or not you want to use shadows and the
 appearance of them. You can activate or deactivate shadow, set shadow
 colour, shadow offset, shadow radius and shadow spread. All changes to
 the shadow settings will be previewed on the canvas, so you are
 immediately able to see the result.
-
-![](Edit_theme_translation_appearance.png)
 
 ### Background
 
@@ -108,16 +93,15 @@ background](#colour-background ""), an [image
 background](#image-background "") or a [video
 background](#video-background "").
 
-![](Edit_theme_background_options.png)
+The **Colour**, **Image** and **Video** buttons are shown at the top of the
+theme editor.
 
 #### Colour background
 
-If you choose a background colour you are advised to choose a colour
-that is a good contrast to the font colour. If you would choose two
-similar colours however, a warning will appear, telling you that it
-might be difficult to read.
-
-![](Edit_theme_colour_background_warning.png)
+Choose a background colour with enough contrast against the font colour.
+Check the preview and test it on the actual display: the 2027.0 theme editor
+does not currently show the warning illustrated by older versions of this
+guide.
 
 #### Image background
 
@@ -132,24 +116,16 @@ the Quelea main folder (`IMAGE GUIDELINES.txt`).
 
 #### Video background
 
-If you would like to use video backgrounds, you will need VLC media
-player installed on your computer. (Visit <http://www.videolan.org/vlc/>
-to download it.) Similar to using an image as the background, you will
-need to browse to the desired video and the file browser will open the
-Quelea video folder first. (Note that you also can use live video as
-background, but that it requires advanced user settings; see [Using
-VLCARG to set up live video
-background)](Advanced_settings#using-vlcarg-to-set-up-live-video-background "Advanced settings").
+Quelea 2027.0 uses GStreamer for video playback. If it is unavailable, Quelea
+will warn you at startup; see [Troubleshooting](Troubleshooting#gstreamer-is-not-found).
+As with an image background, browse to the desired video file. Video
+backgrounds play without sound.
 
 ![](Edit_theme_video_background.png)
 
-If you want, Quelea can stretch the video to fit the screen. You can
-also adjust the hue, if you would like different colours to your
-background video. Of course, this option is best to use only with
-abstract videos. (If you need more video settings, look into the
-advanced settings available through VLCARG mentioned earlier.)
+If you want, Quelea can stretch the video to fit the screen.
 
-![](Edit_theme_video_background_stretch.jpg)
+The **Stretch Video** option is visible beside the video file control.
 
 ### Text position
 

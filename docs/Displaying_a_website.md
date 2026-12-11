@@ -6,9 +6,11 @@ Another feature that makes Quelea rather unique is the ability to
 project a website. Just select “Add website” in either the add menu
 (plus sign) or in the Schedule menu.
 
-![](Add_website.png)
+![](Add_menu_2027.png)
 
 Then you need to add the URL to the website you want to display.
+The screenshots below use a local documentation preview as an example;
+enter the address of the page you want to show.
 
 ![](Enter_URL.png)
 
@@ -51,16 +53,12 @@ smoothly in Quelea and that is intentionally set to a slower refresh
 rate to not overload slower computers. Note that the potential lag
 you might experience is only visible for you, not the people
 watching the projection.
-* Note, if you use
-\[<https://www.tenforums.com/tutorials/5990-dpi-scaling-level-displays-change-windows-10-a.html>|
-scaling\] in Windows the mouse clicks on the preview image will not
-be accurate.
-* Lastly, we must mention that the web browser that exists in Java
-(which this is built on) is relatively old, which means that some
-websites will not be possible to display. For instance, you cannot
-show anything built with Flash, e.g. like older YouTube videos use.
-This is not something we can do anything about, other than hope that
-a future Java update will contain an updated browser.
+* Display scaling can affect the accuracy of clicks forwarded from the
+preview to the projection. Test interactive controls with your display setup
+before relying on them.
+* Quelea uses JavaFX WebView rather than your usual web browser. Some sites,
+media, authentication flows or embedded content may not work in it. Test the
+site and any interactive controls before a service.
 
 -----
 

@@ -5,6 +5,10 @@ chapters.
 
 ## Keyboard shortcuts
 
+These are the default shortcuts. Some can be changed in Quelea's properties;
+on macOS, menu shortcuts using the platform shortcut key use Command rather
+than Ctrl. Shortcut behavior also depends on which panel has keyboard focus.
+
 | Shortcut | Action |
 | --- | --- |
 | Space | Moves the selected item to live |
@@ -23,6 +27,8 @@ chapters.
 | Ctrl + M | Manage notices |
 | Ctrl + Shift + N | New song |
 | Ctrl + T | Open options |
+| Ctrl + K | Open [Search everything](Universal_search) |
+| Ctrl + Shift + P | Toggle [picture in picture](Picture_in_picture) |
 | Arrow keys | Move between sections, slides and items |
 | Page Up/Down | Move between slides (does not work if the database panel is selected) |
 | + | Add the next verse to a Bible passage that is live |
@@ -30,7 +36,6 @@ chapters.
 | C, B, P, T | Jump to a section title (chorus, bridge, pre-chorus, tag) if you have added it to the song |
 | Ctrl/Shift | A pencil will appear if you can edit a slide and a  small dialog will appear if you click, allowing you to change only that slide |
 | Ctrl + Shift + L | Open [Live Text](Live_Text "Live Text") |
-| Ctrl + Alt + P | Open [Planning Center Online](Planning_Center_Online "Planning Center Online") import |
 
 ## Good to know
 
@@ -50,14 +55,11 @@ chapter.
 
 * There are nightly releases available with experimental features (see
 [FAQ (Frequently Asked
-Questions)](FAQ_\(Frequently_Asked_Questions\) "Frequently Asked Questions"))
+Questions)](FAQ_%28Frequently_Asked_Questions%29 "Frequently Asked Questions"))
 
-* The aim is that a new stable release of Quelea will be available each
-six months.
-
-* There are many planed features for future releases. To see some of
+* There are many planned features for future releases. To see some of
 them, see [FAQ (Frequently Asked
-Questions)](FAQ_\(Frequently_Asked_Questions\) "Frequently Asked Questions").
+Questions)](FAQ_%28Frequently_Asked_Questions%29 "Frequently Asked Questions").
 
 * The discussion group is available for all your questions and opinions about Quelea.
 <https://quelea.discourse.group/> If you want to suggest a new feature or report a bug, go to <https://github.com/quelea-projection/Quelea/issues>

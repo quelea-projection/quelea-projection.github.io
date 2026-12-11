@@ -25,8 +25,8 @@ try the latest CI release, download it here:
 ## When will the next stable release be available?
 
 This highly depends on development activity and any critical bugs that
-come to light. We usually release a couple of versions a year, but that
-number will vary depending on how much there is to release\! If you
+come to light. Release timing varies depending on the work ready to release.
+If you
 really need a better estimate, ask on the discussion group.
 
 ## Will you add (x) feature?
@@ -37,7 +37,7 @@ and we'll evaluate whether it's something that we can reasonably add.
 ## How do I report a bug/error?
 
 To help us better troubleshoot and fix the error we'll need the
-[debug log](/Debug_log), so please follow the instructions on that page.
+[debug log](Debug_log), so please follow the instructions on that page.
 
 Next, go to the [discussion group](https://quelea.discourse.group) 
 and see if anyone else has already reported the same thing. 

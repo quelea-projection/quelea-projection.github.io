@@ -1,37 +1,20 @@
-# Bible tab
+# Bible options
 
-The Bible tab lets you select a default Bible, add a Bible, select
-whether or not verse numbers should be displayed in bible passages and
-adjust the layout of a Bible passage.
+Open **Tools → Options → Bible** to manage installed Bible versions and control how passages appear on slides.
 
-![](Bible_tab.png)
+![Bible options in Quelea 2027.0](Bible_tab.png)
 
 ## Default Bible
 
-To set a default bible, simply click the drop-down menu and select one
-of the installed bibles. This will later be the default option when you
-add a new Bible passage (you might need to restart Quelea for the
-changes to take effect).
+Under **Bible versions**, tick the versions you want to use for new passages. They are used in the order in which you tick them. The first is the default, including for the remote control. To change the order, untick and retick versions in the desired order; at least one installed version remains selected. You can choose different versions for an individual passage in the [Bibles library](Adding_items_to_Order_of_Service#adding-a-bible-passage).
 
 ## Add a Bible
 
-If you want to add a Bible, click the “Add bible...” button. 
-
-This allows you to browse to a downloaded Bible of type XML or XMM. If you wish to
-download a Bible, you find XMM bibles in various languages here:
-<http://www.opensong.org/pages/downloads.html> 
-
-And XML bibles in several languages here:
-<http://sourceforge.net/projects/zefania-sharp/files/Bibles/>
-
-Of course; after you have added a Bible, it can also be used as the
-default Bible.
+Click **Add bible...** and select a compatible Bible file, such as an OpenSong XMM or Zefania XML file. The imported Bible appears in the list of installed versions. Bible files are available from [OpenSong](https://www.opensong.org/) and [Zefania](https://sourceforge.net/projects/zefania-sharp/files/Bibles/).
 
 ## Remove a Bible
 
-Select the Bible you want to delete in the dropdown menu and then click the button
-"Delete current bible". You can also manually delete it by removing the file from
-the `.quelea` folder in you user directory.
+Select the version in the list, click **Delete bible**, and confirm. This deletes the installed Bible file. Make sure you have a copy if you may need it again.
 
 ## Layout of Bible passages
 
@@ -45,18 +28,18 @@ the Mobile Lyrics.
 
 ### Keep verses whole across slides
 
-This option will allow you to determine whether
-the text should be divided into slides after a certain amount of words
-(to maintain as high font size as possible) or at the end of a verse
-after a certain amount of words (to ensure that you will not have to
-change slide in the middle of a verse).
+Choose whether Quelea should keep verses together when dividing a passage
+into slides, or allow a slide break within a verse. The text layout also
+depends on the maximum characters per line setting.
 
 ### Max number of verses per slide
 
-The last option overrides the above and allows you to determine how many
-verses you would like to display per slide. A higher number usually
-means smaller font size, since more text needs to be fitted into the
-screen.
+Enable this option and choose the maximum number of verses per slide. A higher
+number can mean a smaller font size, since more text needs to fit on screen.
+
+### Draw a line between Bible versions
+
+Enable this option to separate versions with a line when a slide shows more than one version.
 
 -----
 

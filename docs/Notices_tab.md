@@ -2,14 +2,12 @@
 
 This tab lets you choose your own settings for the notices. You can
 change placement on screen, background colour, the notice speed and the
-font size. Below you see the standard settings. If you wish to change
-the speed of the notices, sliding the knob to the right means faster and
-left slower. For font size, right means bigger and left means smaller.
-The changes will be saved once you click OK and will be applied to the
-next notice you add (i.e. any notices already being displayed when you
-change the settings will not be affected).
+font size. Enter a value or use the arrows to adjust speed and font size,
+then click **OK** to save. A notice's font size is set when it is created or
+edited. Position and speed are read as notices begin scrolling; a background
+already on screen may remain until the notice queue clears.
 
-![](Notices_tab.png)
+![Notice options in Quelea 2027.0](Notices_tab_2027.png)
 
 -----
 

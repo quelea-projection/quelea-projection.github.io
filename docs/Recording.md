@@ -1,7 +1,6 @@
 # Recording
 
-A new feature since Quelea 2016.0 is recording ability. This can for
-instance be used to record sermons or entire services. To use the
+Quelea can record audio, for example a sermon or an entire service. To use the
 recording feature, you first need to set up the recording location.
 Start by going to Options, the Recordings tab and click Browse, next to
 “Path for recordings”. Browse to the folder where you would want the
@@ -15,19 +14,23 @@ at the top of the screen.
 The recording button will then be pushed down and the elapsed time and a
 text box containing the default name will appear.
 
-![](Recording_started.png)
+![Recording controls with an elapsed time and default name](Recording_started.png)
 
-If you want to change the name of the recording, just edit the text to
-whatever you want to call it.
+To change the name, edit the text while recording. Quelea replaces spaces and
+other characters outside letters, numbers, periods and hyphens with
+underscores in the saved filename.
 
-![](Rename_recording.png)
+![Recording controls with an example name](Rename_recording.png)
 
-Simply press the button again to stop recording. The recording will
-automatically be stored in the recordings path and if you have enabled
-[VLC
-converting](Recordings_tab#automatically-convert-recordings-to-MP3-files-(requires-VLC) "Recordings tab"),
-your file will automatically be stored as a MP3 and the default WAV file
-will be deleted.
+These screenshots show the controls during a test with simulated silent input.
+
+Press the button again to stop recording. Quelea saves a WAV file in the
+recordings folder. For Quelea 2027.0, leave automatic MP3 conversion disabled:
+the conversion code differs by platform and should not be relied upon to
+produce a usable MP3. If you need an MP3, convert a copy of the WAV with a
+separate audio tool, then check the result before removing the original. See
+the [Recordings options](Recordings_tab#automatically-convert-recordings-to-mp3-files-requires-vlc)
+for details.
 
 If you experience issues, read more about what you can try in the 
 [Troubleshooting page](Troubleshooting#recordings-does-not-work)

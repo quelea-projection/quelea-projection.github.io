@@ -8,25 +8,23 @@ group](https://quelea.discourse.group/).
 
 ## Brief summary
 
-Quelea is written in Java (the GUI in JavaFX) and hosted on Github. It
-requires (at least) Java 8 to run at the time of writing, but that is
-likely to increase in the near future to Java 10 or 11. You can check
-out the code [here](https://github.com/quelea-projection/Quelea), which
-is a Gradle project.
+Quelea is written in Java with a JavaFX interface. The 2027.0 source uses
+Java 25 and Gradle. The [source repository](https://github.com/quelea-projection/Quelea)
+includes a [setup guide](https://github.com/quelea-projection/Quelea/blob/master/docs/SETUP.md)
+and [contributing guidelines](https://github.com/quelea-projection/Quelea/blob/master/CONTRIBUTING.md).
+The setup guide still refers to Java 11 in places; use a Java 25 JDK for
+the 2027.0 source and configure your IDE's Gradle JVM accordingly.
 
-You are of course welcome to fork the project as well (the beauty of
-open source\!) and make any chances you wish, however bear in mind that
-we probably won't accept them back into the main Quelea codebase unless
-you've asked us first on the discussion group (and we've said
-yes\!)
+You are welcome to fork the project. The contributing guidelines explain
+how to propose changes and recommend discussing new features and major
+refactorings with the maintainers before investing in an implementation.
 
 ## Code quality requirements
 
-`- All new classes and methods must have appropriate Javadoc comments.`
-`- New GUIs should be written in code rather than FXML (I'm aware this goes against the wishes of many, but it helps consistency as we've done things this way thus far.)`
-`- Existing infrastructure must be used where possible and sensible - on importers for example, you should tie into the existing ImportDialog and Parser inheritance hierarchy.`
-`- Proper indentation please - that's 4 spaces per level, no tabs.`
-`- Please keep individual commits reasonably atomic, it makes code reviews much easier.`
+Follow the current [contributing guidelines](https://github.com/quelea-projection/Quelea/blob/master/CONTRIBUTING.md).
+Write clear, documented code and commit messages, use existing infrastructure
+where appropriate, and keep changes focused enough to review. Discuss new
+features and major refactorings before investing in an implementation.
 
 ## FAQ
 
@@ -43,12 +41,11 @@ submitting good, bug free (as far as is reasonable) code, then we may
 consider it. You'd definitely have to provide us with a few good merge
 requests first.
 
-### Can I create an iPhone version of the Remote Control app?
+### Where can I contribute to the mobile remote?
 
-Sure, none of the core developers use Mac (which is needed to build
-apps for iOS). Head over to [this page](Remote_Control_Information) for
-more information about how the current remotes (web and Android apps)
-interact with Quelea.
+The separately maintained [Quelea Mobile Remote](https://github.com/ArvidNy/quelea-flutter-remote)
+supports Android and iOS. See [Remote Control Information](Remote_Control_Information)
+for information about how remotes interact with Quelea.
 
 ## This all sounds a bit draconian
 

@@ -22,8 +22,8 @@ If you manually need to adjust the output colours, size or other visual
 settings on your projector you might want to use Test Patterns: images
 created to simplify the adjustments. To find out how you adjust your
 projector you must consult your product manual. To find the images, go
-to Tools and Test Patterns. When you select an image, it will appear on
-your projector output that you set up in the previous step.
+to Tools and Test Patterns. When you select an image, it appears on the
+configured projector and stage outputs. Close the dialog to clear it.
 
 ![](Projector_test_patterns.png)
 

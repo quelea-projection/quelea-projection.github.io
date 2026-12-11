@@ -5,7 +5,7 @@ Some of these features are unique to Quelea, others are found in similar
 software too. New features are added based on user requests.
 If you discover a feature you miss, or have a suggestion on how to
 improve Quelea, see the [FAQ (Frequently Asked
-Questions)](FAQ_\(Frequently_Asked_Questions\) "FAQ (Frequently Asked
+Questions)](FAQ_%28Frequently_Asked_Questions%29 "FAQ (Frequently Asked
 Questions)") for ways to let the developers know what you think.
 
 1. [Themes](Themes "Themes")
@@ -41,6 +41,8 @@ Questions)") for ways to let the developers know what you think.
 19. [Planning Center Online](Planning_Center_Online "Planning Center Online")
 20. [Live Text](Live_Text "Live Text")
 21. [Song sequences](Song_sequences "Song Sequences")
+22. [Search everything](Universal_search)
+23. [Picture in picture](Picture_in_picture)
 
 -----
 [← Chaper 1 - Short introduction to

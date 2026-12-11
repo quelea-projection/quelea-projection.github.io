@@ -2,6 +2,7 @@
 <html>
    <head>
       <title>Quelea - missing language labels</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
       <style>
          body {
              font-family: Arial;
@@ -24,6 +25,8 @@
              font-weight: normal;
          }
       </style>
+      <link rel="stylesheet" href="../assets/css/colour-theme.css">
+      <script src="../assets/js/colour-theme.js"></script>
 	  <script src="missinglabels.js"></script>
       <script>
          function toggleSec(id, sid) {
@@ -81,7 +84,7 @@
          					
       </script>
    </head>
-   <body onload="load()">
+   <body class="theme-standalone" onload="load()">
       <h1>Quelea - missing labels</h1>
       <span class="introtext">
          <p>This page lists the labels missing from the Quelea translations. It is based on the nightly builds, and should change automatically whenever new labels are committed.</p>

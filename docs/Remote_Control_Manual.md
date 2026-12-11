@@ -1,6 +1,14 @@
 # Remote Control Manual
 
-To be able to use the app you need [Quelea](https://quelea.org) to be installed on a computer. Before you are able to use the app, you first need to connect to the server. If you have problems getting started, you can follow the [troubleshooting guide](Remote_Control_Troubleshooting).
+This guide describes the separate Quelea Mobile Remote app for Android and
+iOS. You need [Quelea](https://quelea.org) on a computer with its
+[Mobile Remote server enabled](Mobile_Remote). Connect the app to that server
+before using it. If you have problems getting started, follow the
+[troubleshooting guide](Remote_Control_Troubleshooting).
+
+The numbered app illustrations below are from an earlier app capture. The app
+and Quelea are released separately, so the appearance may differ by app
+version and platform.
 
 ## Basic layout
 ![](remote-basic-overview.png)
@@ -21,7 +29,7 @@ Go to the previous item in the schedule.
 #### 5. Previous slide
 Go to the previous slide in the active item.
 
-#### 5. Next slide
+#### 6. Next slide
 Go to the next slide in the active item.
 
 #### 7. Next item
@@ -121,24 +129,22 @@ Select an action for when you press both volume buttons at the same time.
 
 | Shortcut | Action |
 | --- | --- |
-| 1-9 | Navigate to a certain slide number if no section titles are found (Android) |
-| Ctrl + 1-9 | Navigate to a certain slide number (iOS) |
+| 1-9 | Navigate to a slide number if no section titles are found |
 | Up/Down | Go to next/previous slide |
 | Page Up/Page Down | Go to next/previous slide |
 | Ctrl/Command/Alt + Up/Down | Go to next/previous item |
 | Ctrl/Command/Alt + Page Up/Page Down | Go to next/previous item |
-| Shift + Left click | Quickly edit text in a slide |
 | F5 | Fade into/out of logo |
 | F6 | Fade into/out of black |
-| F7 | Hide/display lyrics and show background or enter spell check inside of song editor |
-| Ctrl + R | Start/stop recording |
-| Ctrl + D | Open schedule drawer (Android) |
-| Ctrl + L | Open search dialog (Android) |
-| Ctrl + T | Open settings (Android |
-| C | Navigate to section title 'Chorus' if found (Android) |
-| B | Navigate to section title 'Bridge' if found (Android) |
-| P | Navigate to section title 'Pre-chorus' if found (Android) |
-| T | Navigate to section title 'Tag' if found (Android) |
-| I | Navigate to section title 'Intro' if found (Android) |
-| O | Navigate to section title 'Outro' if found (Android) |
-| 1-9 | Navigate to section title 'Verse (number)' if found (Android) |
+| F7 | Hide/display lyrics and show background |
+| Ctrl/Command + R | Start/stop recording |
+| Ctrl/Command + D | Open schedule drawer |
+| Ctrl/Command + L | Open search dialog |
+| Ctrl/Command + T | Open settings |
+| C | Navigate to section title 'Chorus' if found |
+| B | Navigate to section title 'Bridge' if found |
+| P | Navigate to section title 'Pre-chorus' if found |
+| T | Navigate to section title 'Tag' if found |
+| I | Navigate to section title 'Intro' if found |
+| O | Navigate to section title 'Outro' if found |
+| 1-9 | Navigate to a numbered verse if section titles are present |

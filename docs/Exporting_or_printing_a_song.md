@@ -2,9 +2,9 @@
 
 In Quelea you can print an individual song or export one to a PDF.
 Right-click the desired song in the database (not in the schedule) and
-then select either “Export to PDF” or “Print song”. Quelea will then ask
-you if you also want to export/print the chords and translation(s) if
-there is/are any.
+then select either “Export to PDF” or “Print song”. When printing, Quelea
+shows a preview and lets you choose whether to include chords if the song
+has them. Nothing is sent to the printer until you confirm the preview.
 
 ![](Songs_options.png)
 

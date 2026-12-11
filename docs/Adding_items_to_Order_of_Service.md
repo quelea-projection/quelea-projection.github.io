@@ -2,9 +2,8 @@
 
 The Order of Service, or Schedule, is a way for you to organize multiple
 items for a certain occasion, e.g. a service. You can add songs, Bible
-passages, images, presentations, timers and videos (from a file on your
-computer, from YouTube or from a DVD) and then place them in the order
-you would like to have them.
+passages, images, presentations, PDFs, websites, timers and multimedia, and
+then place them in the order you would like to have them.
 
 ## Adding a song
 
@@ -18,47 +17,21 @@ to schedule”. If you want to make sure that the version that you have in
 your database will remain untouched even if you edit the lyrics during
 the service, select “Copy to schedule” instead or enable the setting
 [Copy song to schedule by
-default](Copy_song_to_schedule_by_default "Copy song to schedule by default").
+default](General_tab#copy-song-to-schedule-by-default "Copy song to schedule by default").
 
-![](Add_items_to_schedule_song.png)
+![A song in the library and order of service](Layout_schedule_database_example.png)
 
 ## Adding a Bible passage
 
-To add a Bible passage to your schedule, you start by selecting the
-Bible tab. There your [default
-Bible](Bible_tab#default-bible-and-add-a-bible "Bible tab") will be
-selected, but you are free to select whichever translation you prefer.
-(If your preferred translation is not in Quelea by default, read about
-how you can add Bible translations at [Default Bible and add a
-Bible](Bible_tab#default-bible-and-add-a-bible "Bible tab").)
+1. Select **Bibles** in the library. If no Bibles are installed, add one in [Bible options](Bible_tab#add-a-bible).
+2. Type a reference such as `John 3:16` in the passage field, or select a book, chapter and verse from the grid. Shift-click a verse to select a range.
+3. Check the passage text in the library and click **Add** (or press Enter) to put it in the schedule.
 
-![](Bible_tab.png)
+![Bibles library showing John 3:16–17 in Quelea 2027.0](Bibles_library_2027.png)
 
-Next, you select your desired book by scrolling through them or by
-writing the first letters of the book. Note that the letters you write
-will not be visible but will be remembered as you continue typing.
+Use **+ Version** to add another installed Bible version. Quelea displays the selected versions in order and shows their text before you add the passage. You can remove a version using its remove button or drag versions to reorder them. Where verse numbering differs, check the match and use **Edit** to choose the corresponding passage when needed.
 
-![](Add_items_to_schedule_bible_book.png) ![](Add_items_to_schedule_bible_filter.png)
-
-After that, you write the desired chapter and verse, separated with a
-colon (:). If you wish to add multiple verses, just separate the first
-and the last verse number with a hyphen (-). Not writing a second number
-after the hyphen before adding the passage to your schedule will
-automatically add the remaining verses of the chapter to the passage. If
-you want to add multiple passages from the book at once, just separate
-the full passage path with a comma (,) or a semi-colon (;), e.g.
-`3:16-17;3:21`.
-
-You can also click the verses to extend/shorten the selected passage. If
-you click before or after the selection, the passage is extended to/from
-that verse. If you click a verse in the selection, that will become the
-first verse of the passage.
-
-![](Add_items_to_schedule_bible_verses.png)
-
-Once you have found the desired passage, press enter or click “Add to
-Schedule”. (If you later decide you would like to change the Bible
-version of the passage, just right-click and select “Switch Version”.)
+The [Bible options](Bible_tab) let you choose the versions used by default. You can also use the universal search (Ctrl+K, or Cmd+K on macOS) to find a passage.
 
 ## Adding an image
 
@@ -67,26 +40,26 @@ images found in the Images tab or drag and drop it into your schedule. If
 you wish to add your own images, just click the Plus button on your left
 and browse to the desired image.
 
-![](Add_items_to_schedule_image_tab.jpg)
+![The Images library in Quelea 2027.0](Image_library_2027.png)
 
 Alternatively, you could also add images by using the option in the add
 menu. This option is explained in detail in the section [Displaying an
 image group](Displaying_an_image_group "Displaying an image group").
 
-![](Add_items_to_schedule_image_menu.png)
+![](Add_menu_2027.png)
 
 ## Adding multimedia
 
 If you want to add multimedia to your schedule you have two options: 1)
 add a video or music file stored on your local computer, or 2) add a DVD
-video. Both are found as options under the plus button in the top of the
-screen. Simply select your option and browse to the location of the
-file/DVD. If you have activated the [Video Library
-Tab](General_tab#Show_Video_Library_Tab_\(requires_restart\) "General tab"),
+video. These options are under the plus button at the top of the screen;
+the DVD option is not shown on macOS. Select the option and browse to the
+file or DVD. If you have activated the [Video Library
+Tab](General_tab#show-video-library-tab-requires-restart "General tab"),
 you can also add a video from that tab in a similar way to how you add
 images.
 
-![](Add_items_to_schedule_multimedia.jpg)
+![](Add_menu_2027.png)
 
 ## Adding a presentation
 
@@ -96,7 +69,7 @@ desired presentation stored on your local computer. To set up Quelea to
 use OpenOffice Impress or Microsoft PowerPoint for further features, see
 the [Presentations tab](Presentations_tab "Presentations tab").
 
-![](Add_items_to_schedule_presentation.jpg)
+![](Add_menu_2027.png)
 
 ## Organizing a schedule
 

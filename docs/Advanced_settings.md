@@ -6,70 +6,28 @@ fine-tune Quelea for your needs.
 
 ## VLCARG
 
-VLCARG is a feature that lets you pass argument to VLC, which means
-that you can basically adjust the video in any way you want. It also means
-that you could use live video in Quelea, even as a background video if
-you would like, which is what we will cover here. For more options, read
-the [VLC wiki](https://wiki.videolan.org/Documentation:Command_line/), 
-and feel free to discuss it at the Quelea forum.
-
-### Using VLCARG to set up live video background
-
-The easiest way is probably to fire up VLC, go to media, and then click
-on "Open capture device". You will see something like this:
-
-![](Vlcarg_capture_device.png)
-
-You can then select whatever you want - for this example we will use the
-web camera connected to the computer and set the maximum size to
-640x480. Once you are done, hit the "Show more options" checkbox in the
-bottom left:
-
-![](Vlcarg_more_options.png)
-
-You will see two text fields at the bottom, "MRL" and "Edit Options".
-Take note of these values. (You may also want to hit "Play" right away
-to make sure these options work - if they don't work in VLC directly
-they won't work in Quelea\!)
-
-Next, create a blank text document and open it in notepad (or Notepad++,
-or your favourite plain text editor, but not MS Word or the like\!)
-Paste the contents of the MRL field into the first line of the text
-file, and paste the contents of the "Edit Options" field into the second
-line.
-
-![](Vlcarg_notepad.png)
-
-Save the file, quit notepad and then change the ".txt" extension to
-".vlcarg". Quelea should then pick it up as a video file, and pass on
-the MRL and options you specified to VLC directly. This means you can
-add the file you just created as a video background (see [Video
-background](Themes#video-background "Themes")). Note that Quelea will
-save a copy of the file you created in the Quelea video folder, which
-means you will need to edit the copied version, not the original that
-you created, if you need to change the settings.
+Older Quelea versions supported `.vlcarg` files for VLC capture devices and video backgrounds. Quelea 2027.0 uses GStreamer for video playback, so the old VLC command-line instructions should not be assumed to work. If you need a live camera background, ask on the [Quelea forum](https://quelea.discourse.group/) about a supported setup for your platform.
 
 ## Manually adding settings
 
-Hidden in the Quelea settings file, you can add a few extra options. 
-Start by going to your user folder (in Windows it’s
-usually C:\\Users\\ \[username\]\\). There you have to open the folder
-named “.quelea” (the dot implies that the folder is hidden in Linux and
-OS X, and I won’t cover how you un-hide it or access it anyway here, so
-feel free to search the internet for it – there are a lot of tutorials
-there). Once you have opened the folder, locate the file called
-“quelea.properties”. Open this file in a plain text editor, such as
-Notepad (i.e. not MS Word). There you can add a few extra settings which
-you find below.
+Some settings can be changed in `quelea.properties`. Close Quelea first and
+make a backup of the file, then open it in a plain text editor such as Notepad.
+It is normally in the `.quelea` folder in your home directory; see
+[Moving or copying settings](Moving_copying_settings) for the Snap location.
+Edit existing entries or add the settings below, save the file and restart
+Quelea. Test the result before using it during a service.
 
 ### CCLI number
-For organisations that have an agreement with the CCLI it is technically required to display the organisation's CCLI number on all copies of the lyrics.  Quelea can display your CCLI number beneath the song and copyright information when the lyrics are live.  Simply add the following to `quelea.properties`, replacing `1234` with your CCLI licence number:
+Quelea can display your organisation's CCLI licence number with song and
+copyright information. Check your licence terms for the requirements that
+apply to you. To set the number here, add the following to `quelea.properties`,
+replacing `1234` with your licence number:
 
 ```
 church.ccli.num=1234
 ```
 
-Since Quelea version 2021.0 it is possible to add the CCLI licence number [via the user options](General tab#ccli-number "Setting the CCLI number").
+You can also add the CCLI licence number [via the user options](General_tab#ccli-number "Setting the CCLI number").
 
 ### Fade in/out adjustments
 
@@ -83,9 +41,7 @@ black.fade.duration=1000
 clear.fade.duration=1000
 ```
 
-![](Advanced_setting_fade.png)
-
-As you can see Quelea uses one second by default, but you can change the
+Quelea uses one second by default, but you can change the
 number to any amount of time you would like Quelea to use when it fades in to
 logo, black or clear. A higher number means slower fade (e.g. 2500 = 2.5
 seconds) and a lower number means faster (e.g. 500 = 0.5 seconds).

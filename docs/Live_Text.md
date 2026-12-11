@@ -8,15 +8,18 @@ messages to the worship team if they are the only ones using it.
 
 Start by making sure that the Mobile Lyrics server [is
 activated](Mobile_Lyrics#activating-mobile-lyrics "Mobile Lyrics") and then
-select Live Text under Tools, or use the keyboard shortcut 
-`ctrl` + `shift` + `L`.
+select **Tools → Live Text**, or use **Ctrl+Shift+L** (Cmd+Shift+L on macOS).
+Live Text appears on Mobile Lyrics when the main lyrics output is empty.
 
 ![](Live_text_input.png)
 
-The Live Text window will then appear and there you also find
-instructions on how to use the feature. For each space or punctuation
-character, the text written so far will be sent to the Mobile Lyrics
-users automatically. Below you can see how the text above will appear for the users.
+Type in the Live Text window. When you type a space or punctuation character,
+Quelea sends the current text to Mobile Lyrics. Use a blank line to separate
+slides and click within a slide to send it. Text longer than 200 characters
+in one slide is shortened for the reader. Use **Clear** or **Ctrl+Enter** to
+clear the text at both ends; exiting Live Text also clears it.
+
+Below is the corresponding Mobile Lyrics page for the example above.
 
 ![](Live_text_output.png)
 

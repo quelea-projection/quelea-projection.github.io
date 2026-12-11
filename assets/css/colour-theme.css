@@ -1,0 +1,71 @@
+/* The Slate theme remains the light appearance; these styles add dark mode. */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+.theme-control {
+  position: absolute;
+  right: 10px;
+  bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d0d5dc;
+  font-size: 13px;
+}
+
+.theme-control select {
+  padding: 4px 24px 4px 8px;
+  border: 1px solid #68727e;
+  border-radius: 4px;
+  background: #303842;
+  color: #f3f5f7;
+  font: inherit;
+  cursor: pointer;
+}
+
+.theme-control select:focus-visible {
+  outline: 2px solid #91caff;
+  outline-offset: 3px;
+}
+
+.theme-control--standalone {
+  position: static;
+  justify-content: flex-end;
+  margin: 12px;
+  color: #424b56;
+  font-family: Arial, sans-serif;
+}
+
+:root[data-theme="dark"] body.theme-standalone { background: #171e27; color: #d9e0e8; }
+:root[data-theme="dark"] body.theme-standalone a { color: #8fc9ff; }
+:root[data-theme="dark"] .theme-control--standalone { color: #d0d5dc; }
+
+:root[data-theme="dark"] body { color: #d9e0e8; background: #10151c; }
+:root[data-theme="dark"] #header_wrap { background: linear-gradient(to top, #18222e, #111821); }
+:root[data-theme="dark"] #main_content_wrap { background: #171e27; border-color: #354252; }
+:root[data-theme="dark"] #footer_wrap { background: #10151c; }
+:root[data-theme="dark"] #main_content h1,
+:root[data-theme="dark"] #main_content h2,
+:root[data-theme="dark"] #main_content h3,
+:root[data-theme="dark"] #main_content h4,
+:root[data-theme="dark"] #main_content h5,
+:root[data-theme="dark"] #main_content h6 { color: #f0f4f8; }
+:root[data-theme="dark"] #main_content h2 { background: none; border-bottom: 1px solid #354252; }
+:root[data-theme="dark"] #main_content a { color: #8fc9ff; }
+:root[data-theme="dark"] #main_content a:hover,
+:root[data-theme="dark"] #main_content a:focus { color: #c0e1ff; }
+:root[data-theme="dark"] #main_content pre,
+:root[data-theme="dark"] #main_content code,
+:root[data-theme="dark"] #main_content .highlight { background: #222c38; color: #e4eaf0; box-shadow: none; }
+:root[data-theme="dark"] #main_content .highlight * { color: inherit; }
+:root[data-theme="dark"] #main_content blockquote { color: #b8c3d0; border-color: #68798c; }
+:root[data-theme="dark"] #main_content hr { background: #354252; }
+:root[data-theme="dark"] #main_content table,
+:root[data-theme="dark"] #main_content td { border-color: #526174; }
+:root[data-theme="dark"] #main_content th { background: #303d4c; color: #f5f7fa; }
+:root[data-theme="dark"] #main_content img { border-color: #526174; box-shadow: none; }
+:root[data-theme="dark"] #main_content kbd { background: #303d4c; color: #f5f7fa; border-color: #68798c; box-shadow: none; }
+
+@media (max-width: 520px) {
+  .theme-control { position: static; margin-top: 16px; }
+}

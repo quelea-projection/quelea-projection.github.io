@@ -1,23 +1,26 @@
 # Minister response hack
 
+The screenshots below show where to find the controls; the example text is a
+song rather than a minister-and-response reading.
+
 ## Create a new song with the lyrics or liturgy you wish to use.
 
-![](Quelea_Repsonse_Hack1.png)
+![](Add_songs_database_dialog.png)
 
-## Add any responses in the translation box (create a new translation tab by clicking the gold star)
+## Add any responses in the translation box (create a new translation tab with the plus button)
 
-![](Quelea_Repsonse_Hack2.png)
+![](Translations_tab.png)
 
 ## Customise your theme, including the display of the 'translation' response font
 
-![](Quelea_Repsonse_Hack3.png)
+![](Edit_theme_overview.png)
 
 ## Select the Response translation from the Choose Translations right click menu
 
-![](Quelea_Repsonse_Hack5.png)
+See [Show a translation](Translations#show-a-translation) for the selection steps.
 
 ## Voila\!
 
-![](Quelea_Repsonse_Hack4.png)---
+The response appears using the translation font selected in the theme.
 
 ---

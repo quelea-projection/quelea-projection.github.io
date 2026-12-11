@@ -15,22 +15,20 @@ and selecting “Edit song”). One of the tabs in that window is called
 On the left side you see the default translation: the lyrics added in
 the tab Basic information. On the right side you see the space where the
 translations will be added. To add a translation to a song, press the
-star button in the upper right corner.
+plus button in the upper right corner.
 
 First, you are asked to enter the name of the language to which you
 would like to add a translation. If this is spelled correctly and the
 setting [Attempt to auto-translate
 songs](General_tab#attempt-to-auto-translate-songs "General tab") is
-checked, an automatic translation will be added to your song that you
-later can edit. (There are no guarantees that the automatic translation
-will be entirely accurate, so you are advised to always check the
-translation first before using it live).
+checked, Quelea attempts to fill the new tab using the translation service.
+The attempt can fail, leaving the tab empty. Review and edit any automatic
+translation before using it.
 
 ![](Translations_dialog.png)
 
-In this example, the song is automatically translated to Spanish. As
-Spanish speakers will see, this would need to be edited. To edit, simply
-select the text and write.
+In this example, a Spanish translation has been entered. To edit a
+translation, select its tab and edit the text.
 
 ![](Translations_one_language.png)
 
@@ -66,7 +64,7 @@ settings](Themes#setting-up-a-theme "Themes"). With [Mobile
 Lyrics](Mobile_Lyrics "Mobile Lyrics") each user can select to view its own
 language.
 
-![](Translations_output.jpg)
+![The live panel showing a song and its Spanish translation](Translations_output_2027.png)
 
 -----
 

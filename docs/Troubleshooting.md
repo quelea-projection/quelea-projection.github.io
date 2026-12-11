@@ -7,24 +7,10 @@ new question.
 
 ## The video background flickers as it repeats
 
-Some users have reported the following to help with this:
-
-1.  Open VLC
-2.  Open _preferences_
-3.  Find _Video_
-4.  Uncheck the box _Accelerated video output (Overlay)_
-
-In newer versions, that option doesn't exist, so you'll need to do this:
-
-1.  Open VLC
-2.  Open _preferences_
-3.  Select _All_ under _Show settings_ (bottom left)
-4.  Select _Video_ -&gt; _Output modules_
-5.  Under _Video output module_, select _DirectDraw_
-6.  Select _Video_ -&gt; _Output modules_ -&gt; _DirectDraw_
-7.  Uncheck _Overlay video output_
-
-If you still experience issues, try downgrading VLC to [an older version](http://download.videolan.org/pub/videolan/vlc/2.2.0/win64/vlc-2.2.0-win64.exe) and see if that helps.
+Quelea 2027.0 uses GStreamer for video playback. If a background flickers,
+try another video file and check that GStreamer is available. If the problem
+persists, reproduce it and share the [debug log](Debug_log) and details of
+your operating system and video file on the [forum](https://quelea.discourse.group/).
 
 ## My animations/transitions in a presentation do not appear
 
@@ -46,19 +32,21 @@ The font size is automatically calculated based on how much text there is per se
 * Lower the [maximum amount of characters per line](General_tab#maximum-characters-per-line "Bible tab")
 * Uncheck the [uniform font size](General_tab#use-uniform-font-size "Bible tab")
 
-## VLC is not found even though it is installed
+## GStreamer is not found
 
-It is probably because your VLC version is incompatible with Quelea. 
-You cannot use a 64-bit version of VLC with Quelea if you use the 
-32-bit installer of Quelea and vice versa. To check if this is the 
-case for Windows users, an easy way is to look in your `Program Files` 
-(usually `C:\Program Files`) folder. If this is the issue you will most 
-likely also find a folder called `Program Files (x86)` that contains 
-your 32-bit installations. 
+Quelea uses GStreamer to play video and audio, including video backgrounds.
+If Quelea reports that it cannot find GStreamer, use the download option in
+the warning or visit the [GStreamer downloads page](https://gstreamer.freedesktop.org/download/).
+Install the runtime appropriate for your system and restart Quelea. Some Quelea
+packages include GStreamer; check the package instructions if the warning
+persists.
 
-If Quelea is in one folder (for example `C:\Program Files`) and VLC 
-is in the other (for example `C:\Program Files (x86`) you will need to 
-download and install the corresponding versions of the software.
+## VLC is not found for recording conversion
+
+Quelea 2027.0's automatic recording conversion should be left disabled; see
+the [Recordings options](Recordings_tab#automatically-convert-recordings-to-mp3-files-requires-vlc)
+for the current limitations. Record to WAV, then convert a copy separately if
+you need MP3.
 
 ## I cannot select Output 2 although the projector is connected
 
@@ -77,24 +65,20 @@ local screen and you change that setting the same way as above. 
 
 ## I cannot play YouTube videos
 
-Due to video encryption that seems to be added to more and more YouTube 
-videos today, YouTube support has been removed by default as of Quelea 2017.0. 
-An option would be to play the videos using the [website feature](Displaying_a_website "Displaying a website") 
-(tip: use the "Embed" link). Another possible work-around would be to use 
-one of the many services that offers you to download YouTube videos and 
-then add it to the schedule as a regular video. If you really need this 
-feature and are aware of the fact that most videos will not work, 
-contact the developers in the discussion forum on how to re-enable it.
+Quelea's add menu does not offer a YouTube item. You can try an embeddable
+video URL using [Add website](Displaying_a_website), but playback depends on
+the site and its embedding restrictions. Test the exact video and setup
+before the service. A locally stored video can be added as multimedia.
 
 ## Recordings does not work
 
-On Mac computers, all software that need access to the microphone must
-request permissions to use it. Java (which Quelea is written in) has
-currently no way to specifically ask for it. Some users have reported
-that they get the permission request when they run the software as administrators.
-You could also try seeing if using the cross-platform installation
-helps you. If you are experiencing issues with another operating system,
-such as Window, feel free to [open an issue for it](https://github.com/quelea-projection/Quelea/issues).
+Check that a recording folder is set in [Recordings options](Recordings_tab),
+that an audio input is connected and selected in your operating system, and
+that the application has microphone permission. On macOS, check **System
+Settings → Privacy & Security → Microphone** for Quelea or the application
+used to launch it. If recording still fails, share your operating system,
+installation type and [debug log](Debug_log) in a forum post or
+[issue](https://github.com/quelea-projection/Quelea/issues).
 
 -----
 
