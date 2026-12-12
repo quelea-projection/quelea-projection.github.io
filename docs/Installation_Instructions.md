@@ -14,6 +14,12 @@ Download the Windows x64 installer from the [Quelea downloads page](https://quel
 
 Download the Mac archive from the downloads page, extract it, and drag Quelea into your Applications folder.
 
+If the system warns about the file being damaged, run this command in the Terminal first and then you will be able to start Quelea.
+
+```sh
+xattr -dr com.apple.quarantine /Applications/Quelea.app
+```
+
 ## Linux
 
 ### Snap
